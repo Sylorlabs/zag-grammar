@@ -1,0 +1,15 @@
+{
+  "name": "zag-tmgrammar",
+  "version": "0.1.0",
+  "description": "TextMate grammar for the Zag programming language",
+  "license": "MIT",
+  "contributes": {
+    "grammars": [
+      {
+        "language": "zag",
+        "scopeName": "source.zag",
+        "path": "./syntaxes/zag.tmLanguage.json"
+      }
+    ]
+  }
+}
